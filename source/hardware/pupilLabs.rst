@@ -34,7 +34,7 @@ Components added by Pupil Labs
 * See the `Pupil Labs page <https://docs.pupil-labs.com/neon/data-collection/psychopy/>`_ for descriptions of these components.
 
 .. note::
-    You can use either the Pupil Labs event markers or the general `Eyetracker Marker component <https://psychopy.org/builder/components/EyetrackerMarkerComponent.html>`_ to write a text marker to the hdf5 file.
+    You can use either the Pupil Labs event markers or the general :ref:`Eyetracker Marker component <EyetrackerMarkerComponent>` to write a text marker to the hdf5 file.
 
 Example workflow
 -------------------------------------------------------------
