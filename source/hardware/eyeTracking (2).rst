@@ -64,8 +64,8 @@ Calibration and validation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * It's vitally important that you calibrate and validate your eye tracker. To do this, you will use two standalone components: **Eyetracker calibrate** and **Eyetracker validate**. Note that different eye trackers may run calibration slightly differently; for example, this is not necessary for Pupil Labs - here you can use the April Tag or April Tag Frame components.
-* These are a little different from other components in that they form a routine all on their own (a `"standalone routine" <https://devdocs.psychopy.org/builder/routines.html#routines>`_). You'll need to add them in right at the start of your experiment Flow.
-* The `Eyetracker calibrate component <https://psychopy.org/builder/components/EyetrackerCalibrationRoutine.html>`_ has all of the options you would expect from an eye tracker calibration:
+* These are a little different from other components in that they form a routine all on their own (a :ref:`"standalone routine" <routines>`). You'll need to add them in right at the start of your experiment Flow.
+* The :ref:`Eyetracker calibrate component <EyetrackerCalibrationRoutine>` has all of the options you would expect from an eye tracker calibration:
 
 .. figure:: /images/eyeCaliBasic.png
     :scale: 20%
@@ -82,13 +82,13 @@ Calibration and validation
 
     This tab allows you to set the properties of the target animation, such as how much it will expand and how long it will be on the screen for. Set the `Progress Mode` to 'time' if you'd like the target to change positions after a certain amount of time, or to 'space key' if you'd like it to change position when the space key is pressed.
 
-* The `Eyetracker validate component <https://psychopy.org/builder/components/EyetrackerValidationRoutine.html>`_, you'll notice, is pretty much identical to the calibration component - that's because it will use the calibration information to present the same screen to the participant to cross-check the recorded gaze position with the calibrated gaze position.
+* The :ref:`Eyetracker validate component <EyetrackerValidationRoutine>`, you'll notice, is pretty much identical to the calibration component - that's because it will use the calibration information to present the same screen to the participant to cross-check the recorded gaze position with the calibrated gaze position.
 * The Eyetracker validate component will then show the offset between the recorded and calibrated gaze positions. You'll want these to be as close as possible to ensure that your eye tracker is recording gaze accurately.
 
 Recording
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* The next component to add is the `Eyetracker Record component <https://psychopy.org/builder/components/EyetrackerRecordComponent.html>`_, as this starts and stops the eye tracker recording. Usually, you would add this component to your instructions routine or something similar, so that your eye tracker is set off recording before your trials start, but you can add them in wherever makes sense for your experiment:
+* The next component to add is the :ref:`Eyetracker Record component <EyetrackerRecordComponent>`, as this starts and stops the eye tracker recording. Usually, you would add this component to your instructions routine or something similar, so that your eye tracker is set off recording before your trials start, but you can add them in wherever makes sense for your experiment:
 
 .. figure:: /images/eyeRecord.png
 
@@ -127,7 +127,7 @@ Regions of interest (ROIs)
 Event markers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* `Eyetracker marker components <https://psychopy.org/builder/components/EyetrackerMarkerComponent.html>`_ can be added to add event markers to the eye tracking data. This is useful for identifying important events during an experiment, such as the beginning of a trial, the presentation of a stimulus, or the participant's response.
+* :ref:`Eyetracker marker components <EyetrackerMarkerComponent>` can be added to add event markers to the eye tracking data. This is useful for identifying important events during an experiment, such as the beginning of a trial, the presentation of a stimulus, or the participant's response.
 
   * In the component settings, you can specify the text you want to record as an event marker (e.g., `trial_start`), the category (an optional label that can be used to group or organise event markers) and when to send the event marker during the routine.
   * This event marker will appear in the `experiment > messageevents` section of the hdf5 file.
