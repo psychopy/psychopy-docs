@@ -92,7 +92,7 @@ Text
     
 .. _textboxcomponent-placeholder:
 
-Placeholder text (*if :ref:`textboxcomponent-editable` is checked*)
+Placeholder text (*if* :ref:`Editable? <textboxcomponent-editable>` *is checked*)
     Placeholder text to show when there is no text contents.
     
 Layout
