@@ -28,6 +28,7 @@ Setting the study URL in |prolific|_
 To recruit participants to your PsychoPy study you should see a screen as in :numref:`prolificSettingsOnline` while creating/modifying your study at https://prolific.co:
 
 .. figure:: /images/prolificSettingsOnline.png
+    :alt: Prolific's Study Link settings. Red boxes highlight the study URL, a run.pavlovia.org address ending in parameters for participant, study_id and session, and the selected option "I'll use URL parameters".
     :name: prolificSettingsOnline
     :align: center
     :figclass: align-center
@@ -37,6 +38,7 @@ To recruit participants to your PsychoPy study you should see a screen as in :nu
 Note in the above that I have set the `participant`, `session` and `study_id` for our study using a URL `query string`_. These values will be populated by |prolific|_ when participants are sent to the study URL. Prolific will help you to format these correctly if you tick the `Include URL Parameters?` box which will bring up the following dialog. I've changed the default values that PsychoPy will use to store the variables (e.g. to be `participant` and `session` which are the default names for these in PsychoPy):
 
 .. figure:: /images/prolificSettingsInsertParams.png
+    :alt: Prolific's URL Parameters dialog. PROLIFIC PID is set to "participant", STUDY ID to "study_id" and SESSION ID to "session", with a preview of the resulting study URL above them.
     :name: prolificSettingsInsertParams
     :align: center
     :figclass: align-center
@@ -51,6 +53,7 @@ Setting the completion URL in PsychoPy
 Do not show the completion code to your participants before they have completed your study. Displaying the completion code may result in data loss, since it encourages your participants to return to Prolific before they have completed your study. Instead copy the `Completion URL` from the main control panel above and paste that into the online tab for your PsychoPy `Experiment Settings` as in :numref:`prolificCompletionURLexpSettings`:
 
 .. figure:: /images/prolificCompletionURLexpSettings.png
+    :alt: The Online tab of PsychoPy's Experiment Settings, with a Prolific submission link pasted into the "Completed URL" field.
     :name: prolificCompletionURLexpSettings
     :align: center
     :figclass: align-center

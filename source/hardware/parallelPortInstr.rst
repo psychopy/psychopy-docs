@@ -13,6 +13,7 @@ If you'd like to use a `Parallel Port` to **record** responses (for example from
 * Add your Parallel Port component to your routine in the same way that you would with any other component:
 
 .. figure:: /images/parallel1a.png
+	:alt: The I/O section of the component panel, containing the Parallel Out and Qmix Pump components. A note says to select Parallel Out.
 
 	Select the `Parallel Port` component from the `I/O` or `EEG` component drop-down menus.
 
@@ -20,6 +21,7 @@ If you'd like to use a `Parallel Port` to **record** responses (for example from
 * For maximum precision, we'll set the trigger to be sent when the status of our stimulus is set to `started`:
 
 .. figure:: /images/parallel1b.png
+    :alt: The Basic tab of a Parallel Port component. Start is set to "condition", highlighted in red, with the value $stimulus.status == STARTED. Stop is set to a duration of 0.1 seconds. A note says to leave the trigger on long enough for your device to detect it.
 
     In the `Basic` tab, we'll choose to start our trigger when a condition is met by selecting `condition` from the `Start` drop down.
 
@@ -30,6 +32,7 @@ If you'd like to use a `Parallel Port` to **record** responses (for example from
 * Now, in the `Data` tab, we set the data we want the trigger to actually send:
 
 .. figure:: /images/parallel1c.png
+    :alt: The Data tab of a Parallel Port component, with "Start data" set to 1 and "Stop data" set to 0. "Sync timing with screen refresh" is ticked and highlighted in red, so that the trigger is sent at the same time as the stimulus.
 
     Set the data to be sent by the trigger
 
@@ -43,6 +46,7 @@ If you'd like to use a `Parallel Port` to **record** responses (for example from
 * Now, in the `Hardware` tab of the parallel port component in PsychoPy, select the correct parallel port address:
 
 .. figure:: /images/parallel2.PNG
+	:alt: The Hardware tab of a Parallel Port component with the "Port address" drop-down open. The options are 0x0378, 0x03BC, LabJack U3 and USB2TTL8.
 
 	Select your port from the drop down, if you don't see it listed just follow the next step.
 
@@ -50,6 +54,7 @@ If you'd like to use a `Parallel Port` to **record** responses (for example from
 * If you do not see the correct address in the drop down, in PsychoPy navigate to: `File > Preferences > Hardware > Parallel Ports > Click the "..." icon > Click the New Item icon > Enter the parallel port address > OK > Apply`:
 
 .. figure:: /images/parallel3.PNG
+	:alt: The PsychoPy Preferences dialog with three labelled steps: select Hardware on the left, press the "..." icon at the end of the parallel ports row, then press the new item icon in the parallel ports window to add a port.
 
 	Follow these steps to add your port address, only if it was not already in the drop-down menu.
 
@@ -67,6 +72,7 @@ If you're using a Mac, it's recommended that you skip this step. For Windows use
 * Download the InpOutx64.dll and InpOutx32.dll files from `here <https://www.highrez.co.uk/Downloads/InpOut32/>`_. You need to use the "Binaries only - x86 & x64 DLLs and libs" option under the `Download Links` subheading near the bottom of the page:
 
 .. figure:: /images/parallel4.PNG
+	:alt: The Download Links section of the InpOut32 web page, with a red box around the first link, "Binaries only - x86 & x64 DLLs and libs".
 
 	The correct folder to select is shown here.
 
@@ -81,6 +87,7 @@ Step three: Test your triggers
 * To check that everything works, we recommend that you set up a very basic experiment that looks similar to this:
 
 .. figure:: /images/parallel5.png
+    :alt: PsychoPy Builder showing a simple test experiment with a single "trial" routine. It contains a parallel port component called "trigger_1", lasting 0.1 seconds, and a polygon called "stimulus", lasting 1 second. Both start at 0 seconds.
 
 
 

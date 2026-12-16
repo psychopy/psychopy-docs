@@ -72,6 +72,7 @@ A simple staircase allows you to input the step sizes that you want the staircas
 * To add just one simple staircase, you'll firstly need to add a loop around the routines you want to repeat. Then, from the loop type drop-down list select "staircase":
 
 .. figure:: /images/simplestair_loop.png
+    :alt: The Loop Properties dialog with the loopType drop-down open and "staircase" highlighted. The other options are random, sequential, fullRandom and interleaved staircases.
 
 * You'll now see a list of parameters:
 
@@ -97,6 +98,7 @@ A simple staircase allows you to input the step sizes that you want the staircas
 * To add more than one staircase, add a loop in the same way as above but select "Interleaved staircases" from the loop type drop-down list, then "simple" from the stair type drop-down:
 
 .. figure:: /images/interleaved_simple.png
+    :alt: The Loop Properties dialog with loopType set to "interleaved staircases", nReps set to 50, stairType set to "simple" and switchMethod set to "random".
 
 
 * Set nReps to the minimum number of trials to run.
@@ -122,6 +124,7 @@ A simple staircase allows you to input the step sizes that you want the staircas
  * You'll then need to input values for each of your staircases. For example:
 
 .. figure:: /images/simplestair_conds.png
+    :alt: Conditions table with two staircases, labelled high_SF and low_SF. Their start values are 50 and 5. All other values are the same for both: nReps 30, maxVal 100, minVal 5, stepSizes [2,1,0.5], stepType lin, nUp 2, nDown 2 and nReversals 5.
 
     This example has two staircases, one that will start with a high spatial frequency and one that will start with a low spatial frequency.
 
@@ -139,6 +142,7 @@ Rather than setting the step sizes manually, as with a simple staircase, the QUE
 * To add a QUEST staircase, you'll firstly need to add a loop around the routines you want to repeat. Then, from the loop type drop-down list select "Interleaved staircases" and "QUEST" from the stair type drop-down:
 
 .. figure:: /images/quest_loop.png
+    :alt: The Loop Properties dialog with loopType set to "interleaved staircases", nReps set to 50, stairType set to "QUEST" and switchMethod set to "random".
 
 * Set nReps to the minimum number of trials to run.
 * If you're using more than one staircase, use the switch method drop-down list to select whether you want to switch between your staircases sequentially or randomly. If you're only using one staircase you can just leave this set to the default value. 
@@ -172,6 +176,7 @@ QUEST Plus is an extension of the original QUEST procedure set out by Watson and
 * To add a QUEST Plus staircase, you'll firstly need to add a loop around the routines you want to repeat. Then, from the loop type drop-down list select "Interleaved staircases" and "QUEST Plus" from the stair type drop-down:
 
 .. figure:: /images/questplus_loop.png
+    :alt: The Loop Properties dialog with loopType set to "interleaved staircases" and the stairType drop-down open, with "questplus" highlighted below the options simple and QUEST.
 
 * Now, you'll need to create a conditions file that contains the following column headers/variables:
 

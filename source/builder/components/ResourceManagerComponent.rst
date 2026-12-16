@@ -24,6 +24,7 @@ However, sometimes this loading can take a pretty long time. This happens either
 You can find the Resource Manager under "Custom" in the Component Panel. The component has many properties similar to any other component, a start time, a duration etc. The most important fields in the component are **Resources**, indicating the list of resources to load, and **Preload Actions**, indicating if we are initiating loading (Start), checking previously initiated loading has completed (Check), or both (Start and Check). For experiments where we might have several resource manager components, we can also check if the resources from *all* components currently exist in memory by selecting "Check All".
 
 .. image:: /images/resource_manager.png
+        :alt: The Basic tab of a Resource Manager component. Start is set to 0 seconds, the Resources list contains five .mp4 video files, "Check All" is ticked, and "Preload Actions" is set to "Start and Check".
         :width: 60%
 
 Categories:

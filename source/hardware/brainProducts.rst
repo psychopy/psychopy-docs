@@ -21,6 +21,7 @@ To communicate with Brain Products devices, you'll need to add in some Python co
 * First, add in a code component to your `Instructions` routine (or something similar, at the start of your experiment):
 
 .. figure:: /images/insertCode.png
+    :alt: PsychoPy Builder with an arrow leading from the Code component, in the Custom section of the component panel, to the code Properties dialog it opens. The Begin Experiment tab is selected, showing two empty code panels side by side.
 
     Select the `Code component` from the `Custom` component drop-down
 
@@ -75,6 +76,7 @@ Step four: Test your triggers
 * To check that everything works, we recommend that you set up a very basic experiment that looks similar to this:
 
 .. figure:: /images/serialExp.png
+    :alt: PsychoPy Builder showing a simple test experiment. The Flow has an instructions routine, a trials routine inside a loop, and an end routine. The instructions routine contains a text component, a keyboard component and a code component called "init_code".
 
 
 

@@ -36,6 +36,7 @@ Launching a pilot
 5. On completion of a Pilot run (not running mode) a data file will download automatically to your computer.
 
 .. figure:: /images/pilotModePavlovia.png
+    :alt: A Pavlovia project page with red arrows pointing to the PILOTING tile in the Status section, then to the Pilot button at the top right.
     :name: pilotModePavlovia
     :align: center
     :figclass: align-center
@@ -59,6 +60,7 @@ Debugging tips
 - Make sure files and resources are correctly referenced (e.g. no spelling, capitalization or punctuation differences).
 
 .. figure:: /images/disableRoutine.png
+    :alt: Red arrows leading from the "Routine settings" button, to the Testing tab of the routine's Properties dialog, to the ticked "Disable Routine" checkbox.
     :name: disableRoutine
     :align: center
     :figclass: align-center

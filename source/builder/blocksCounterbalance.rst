@@ -17,10 +17,12 @@ This example is included in the Builder demos, as of |PsychoPy| 1.85, as "images
 You can add a loop around your trials, as normal, to control the trials within a block (e.g. randomly selecting a number of images) but then you will have a second loop around this to define how the blocks change. You can also have additional Routines like something to inform participants that the next block is about to start.
 
 .. image:: blocksImagesFlow.png
+    :alt: PsychoPy Builder Flow with two nested loops. An outer loop called "blocks" surrounds a "readyMessage" routine and an inner loop called "trials", which surrounds the "trial" routine.
 
 So, how do you get the block to change from one set of images to another? To do this create three spreadsheets, one for each block, determining the filenames within that block, and then another to control which block is being used:
 
 .. image:: blocksImagesCondFiles.png
+        :alt: Three spreadsheets. faceBlock.xlsx and houseBlock.xlsx each have a "stimFile" column listing three image paths, such as stims/face01.jpg and stims/house01.jpg. chooseBlocks.xlsx has a "condsFile" column listing facesBlock.csv and housesBlock.csv, and a "readyMsg" column with "Some faces" and "Some houses".
         :scale: 50 %
 
 **Setting up the basic conditions.** The facesBlock, and housesBlock, files look more like your usual conditions files. In this example we can just use a variable `stimFile` with values like `stims/face01.jpg` and `stims/face02.jpg` while the housesBlock file has `stims/house01.jpg` and `stims/house02.jpg`. In a real experiment you'd probably also have response keys andsuchlike as well.
@@ -41,12 +43,14 @@ In a counterbalanced design you want to control the order explicitly and you wan
 Now we need to create further conditions files, to specify the exact orders we want, so we'd have something like `chooseBlockA.xlsx` and `chooseBlockB.xlsx`:
 
 .. image:: counterbalanceCondFiles.png
+        :alt: Two spreadsheets with the columns "condsFile" and "readyMsg". chooseBlocksA.xlsx lists facesBlock.csv then housesBlock.csv; chooseBlocksB.xlsx lists the same files in the opposite order.
         :scale: 50 %
 
 
 The last part of the puzzle is how to assign participants to groups. For this you *could* write a Code Component that would generate a variable for you (`if.....: groupFile = "groupB.xlsx"`) but the easiest thing is probably that you, the experimenter, chooses this using the GUI we present at the start of the experiment. So, we add a field to our GUI using experiment settings:
 
 .. image:: experimentSettingsGroup.png
+        :alt: The Basic tab of the Experiment Settings dialog. Under "Experiment info", a field called "group" has been added with the default value ["A", "B"].
         :scale: 50 %
 
 Note that entering a *list* as the default input will present us with a dropdown in our GUI.
@@ -70,6 +74,7 @@ What is key to understanding how this method works is that in a loop "nReps" (or
 So, imagine we have 2 "subtasks" or "trial types". Our flow might look something like this:
 
 .. image:: counterbalanceTasksFlow.png
+        :alt: PsychoPy Builder Flow in which routines "task1" and "task2" each have their own loop, "task1loop" and "task2loop", and both are enclosed by an outer loop called "tasksloop".
         :scale: 50 %
 
 Here we have 2 totally different tasks/trials, each with its own loop. Now imagine one participant is presented with these tasks using the order Task1 -> Task2 whilst another is presented with Task2 -> Task1.
@@ -77,6 +82,7 @@ Here we have 2 totally different tasks/trials, each with its own loop. Now imagi
 The loop surrounding each task will look something like this (although here I have stripped the parameters to the bare minimum, you will likely have a conditions file):
 
 .. image:: counterbalanceTasksInnerLoop.png
+        :alt: The task1loop Properties dialog, with "Num. repeats" set to the variable task1Reps and the Conditions field left empty.
         :scale: 50 %
 
 Where the number of times that block is repeated (or occurs at all!) is determined by the outer loop (e.g. Task1 nReps = 'task1Reps', Task2 nReps = 'task2Reps').
@@ -84,6 +90,7 @@ Where the number of times that block is repeated (or occurs at all!) is determin
 For our outer loop we will use conditions files that look something like this:
 
 .. image:: counterbalanceTasksCondFile.png
+        :alt: Spreadsheet with the columns "task1Reps" and "task2Reps". The first row has the values 1 and 0, and the second row has 0 and 1.
         :scale: 50 %
 
 Each row corresponds to how many times a subtask routine (or set of routines) will be repeated per iteration of the outer loop. 

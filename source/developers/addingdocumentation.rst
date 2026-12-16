@@ -22,15 +22,18 @@ For instance, the page: https://psychopy.org/builder/routines.html is created fr
 1. In your fork of the PsychoPy repository, click through to the routines.rst file located in: docs/source/builder and click on the 'edit' pencil icon:
 
 .. figure:: /images/edit_rst.png
+    :alt: The file routines.rst on GitHub, with a red box around the pencil-shaped edit icon at the top right of the file preview.
 
 2. Make the changes you need to.
 3. Click on the 'Commit changes…' button that becomes active when you've made changes:
 
 .. figure:: /images/commit_changes_rst.png
+    :alt: The file routines.rst open in GitHub's editor, with a red box around the green "Commit changes..." button at the top right.
 
 4. Add a commit message: For documentation changes we use 'DOC:' followed by a brief description of what we've changed (see :ref:`usingRepos` for more on commit messages):
 
 .. figure:: /images/rename_commit.png
+      :alt: GitHub's "Commit changes" dialog with the commit message "DOC: Fixed typo in routines.rst" and the option "Commit directly to the release branch" selected.
       :scale: 60%
 
 5. Commit your changes: This commits the changes you've made to your PsychoPy repository. You now need to make a pull request so that those changes can be merged into the main PsychoPy repository. 
@@ -41,17 +44,21 @@ Make a pull request:
 1. Click back into your main PsychoPy repository:
 
 .. figure:: /images/back_to_psychopy.png
+    :alt: The path above a file on GitHub, reading psychopy / docs / source / builder / routines.rst, with a red box around the "psychopy" link.
 
 2. Click on the message that says 'Compare and pull request':
 
 .. figure:: /images/comp_pr.png
+    :alt: The main page of a psychopy fork on GitHub. A yellow banner says that a branch had recent pushes, with a red box around its "Compare & pull request" button.
 
 3. As you want to contribute to the documentation on the website, you'll need to select 'release' as your base branch:
 
 .. figure:: /images/choose_base.png
+    :alt: GitHub's "Open a pull request" page. The "base: dev" drop-down is open, and red boxes highlight the drop-down and the "release" branch in its list.
 
 4. Make sure the title of your pull request matches the one that you put as your commit message. You can add a description of your changes if you like, too. Then click 'Create pull request':
 
 .. figure:: /images/create_pr.png
+    :alt: GitHub's "Open a pull request" page with the base set to release and the title "DOC: Fixed typo in routines.rst". A red box highlights the "Create pull request" button below the description field.
 
 5. You've made a pull request! Your code will be reviewed, and you'll receive an email when your changes have been pulled in!

@@ -99,6 +99,7 @@ For converting movies, you could use `VLC Player <https://www.videolan.org/vlc/>
 5. Finally, save your profile by clicking the "Create" button.
 
 .. figure:: videoSettings.png
+    :alt: Four VLC dialogs with settings highlighted in red. In the Convert dialog, the new profile button. In the profile editor, the name PsychoJS with MP4/MOV encapsulation; video enabled with the H-264 codec at 800 kb/s; and audio enabled with the MP3 codec at 128 kb/s and a sample rate of 44100 Hz.
     :name: videoSettings
     :align: center
     :figclass: align-center
@@ -119,6 +120,7 @@ In Builder:
    - Export HTML (default is fine for most experiments, unless you are manually modifying the compiled JS code - not recommended for beginners)
 
 .. figure:: /images/addResources.png
+    :alt: PsychoPy Builder with red arrows leading from the Experiment Settings cog icon, to the Online tab of the Properties dialog, to the "Add multiple items" button. An "Add item" button is below it.
     :name: filterComponents
     :align: center
     :figclass: align-center
