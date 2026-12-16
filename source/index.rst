@@ -6,14 +6,19 @@
     :class-container: news-reel
 
     .. grid-item-card:: :octicon:`info` News
+        :link: https://www.eventbrite.co.uk/e/official-virtual-psychopy-workshop-2027-april-13th-16th-tickets-2002616191939?aff=oddtdtcreator
+
+        Join us for our virtual workshop! April 13th-16th 2027, 13:00-17:00 UK time
+
+    .. grid-item-card:: :octicon:`info` News
+        :link: https://www.eventbrite.co.uk/e/official-virtual-psychopy-workshop-2027-may-1013-americas-hours-tickets-2006920442067?aff=oddtdtcreator
+
+        Join us for our virtual workshop for Americas time zones! May 10th-13th 2027, 17:00-21:00 UK time
+
+    .. grid-item-card:: :octicon:`info` News
         :link: https://psychopy.org/download
 
         Introducing PsychoPy Studio: The smoother, more user-friendly rebuild of the PsychoPy desktop app
-
-    .. grid-item-card:: :octicon:`info` News
-        :link: https://workshops.psychopy.org/
-
-        Join us for our Virtual workshop! October 13th-16th.
 
     .. grid-item-card:: :octicon:`info` News
         :link: https://opensciencetools.org/
