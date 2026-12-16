@@ -45,6 +45,7 @@ Once your experiment is ready for participants:
    - **Save periodically (License-only feature)** – Saves data periodically during the experiment instead of only at the end. This reduces the risk of losing data if a participant exits early or if a technical error occurs.
 
 .. figure:: /images/dataOptionsPavlovia.png
+    :alt: Data saving options on a Pavlovia project page. Under Results Format, CSV is selected rather than DATABASE. Under Saving Results, "Save incomplete results" is switched on and "Save periodically" is switched off.
     :name: dataOptionsPavlovia
     :align: center
     :figclass: align-center

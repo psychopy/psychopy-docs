@@ -30,6 +30,7 @@ Steps
 - Grant the service account access to Google Speech Client.
 
 .. figure:: /images/service_acc_setup.png
+	:alt: The "Grant this service account access to the project" step in Google Cloud. The role list is filtered by "spee" and a red arrow points to the role "Cloud Speech Client".
 	
 	Search for "Google Speech Client" and give this account access to that API.
 
@@ -41,12 +42,14 @@ Steps
 
 
 .. figure:: /images/make_json.png
+	:alt: A Google Cloud service account page with three numbered arrows: 1 points to the Keys tab, 2 to the Add Key button, and 3 to the JSON option in the "Create private key" dialog.
 	
 	Generate a downloadable JSON for this project.
 
 - Finally, in |PsychoPy| go fo File > Preferences and add the path to the JSON file in General > appKeyGoogleCloud.
 
 .. figure:: /images/appkey_preferences.png
+	:alt: PsychoPy Builder with two numbered arrows: 1 points to the File menu, and 2 to the empty appKeyGoogleCloud field in the General section of the PsychoPy Preferences dialog.
 	
 	Setup your |PsychoPy| preferences to use your downloaded JSON - this will apply to all experiments using the mic - not just this |PsychoPy| experiment.
 

@@ -47,6 +47,7 @@ Adding parameters
 The controls that you see in |PsychoPy| Studio/Standalone are created based on the value of the ``.params`` attribute of your Component.
 
 .. image:: slider-params-example.png
+    :alt: The Appearance tab of a Slider component's dialog, with controls for label color, marker color, line color, color space, opacity, contrast and style tweaks. Most have a drop-down for when the value updates, set to "constant".
 
 This attribute should be a ``dict``, with each key being a ``Param`` object. These objects can be created with the following values:
 

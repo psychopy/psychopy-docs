@@ -33,6 +33,7 @@ Adding new files and folders
 2. You can create a new directory or upload files directly.  
 
 .. figure:: /images/webide-fileupload.png
+    :alt: The GitLab Web IDE file list for a project called "my-new-project". The "Upload file" icon is highlighted, between the new file and new folder icons.
     :name: createNewGitlabProject
     :align: center
     :figclass: align-center
@@ -49,6 +50,7 @@ Creating a new Pavlovia project
 2. Select **"New Project" > "Create Blank Project"**.
 
 .. figure:: /images/newproject-gitlab.png
+    :alt: The green "New project" button at the top right of the GitLab projects page.
     :name: createNewGitlabProject
     :align: center
     :figclass: align-center
@@ -57,6 +59,7 @@ Creating a new Pavlovia project
 3. Give your project a **name** and optionally a **description**. Leave all other settings as default.
 
 .. figure:: /images/create-new-gitlab-project.png
+    :alt: GitLab's "Create blank project" form with the project name "my-new-project" and a short description filled in. The visibility level is Private, and the green "Create project" button is at the bottom.
     :name: createNewGitlabProject
     :align: center
     :figclass: align-center

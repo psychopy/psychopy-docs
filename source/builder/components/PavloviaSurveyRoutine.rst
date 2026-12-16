@@ -38,6 +38,7 @@ Get ID
 You can make a Pavlovia Survey in Pavlovia by selecting "Dashboard" and Surveys (for details see `this guide <https://pavlovia.org/docs/surveys/overview>`_). Once you have created a Survey, the survey ID will be visible in the "Overview" tab of that survey as shown below. Alternatively, you can find the Survey directly from PsychoPy by selecting "Find online..."
 
 .. image:: /images/FindSurveyID.png
+    :alt: The Overview tab of a survey on Pavlovia, with a red arrow pointing to the Survey Id, which is shown beneath the survey's name, status and dates.
     :width: 60%
 
 Get JSON
@@ -46,6 +47,7 @@ Get JSON
 Another way you can add a Pavlovia Survey to your experiment is by directly adding the "Survey Model File". When creating a Survey in Pavlovia you can select "Download" to download the json file used to create that Survey (you could actually share this with others and they could "Import" your json to re-use your Survey!). In PsychoPy, if you select "Survey Model File" - you will need to load the json file you've downloaded. 
 
 .. image:: /images/FindJSON.png
+    :alt: The Design tab of a survey on Pavlovia, with a red arrow pointing to the Download button, located between the Save and Clear buttons above the survey designer.
     :width: 60%
 
 

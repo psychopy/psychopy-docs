@@ -39,6 +39,7 @@ You can also download the experiment files from the
 When creating your experiment in PsychoPy Builder, you can choose to selectively display components that will work online by selecting the filter icon next to "Get more" on your component panel and selecting PsychoJS (online).
 
 .. figure:: /images/filterComponents.png
+    :alt: The PsychoPy Builder component panel, with red arrows pointing to the filter icon next to "Get more..." and from there to "PsychoJS (online)" in the "Show components which work with..." dialog.
     :name: filterComponents
     :align: center
     :figclass: align-center

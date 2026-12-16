@@ -12,4 +12,4 @@ Having set up your monitor settings you should then tell |PsychoPy| which of you
 .. only:: html
 
     .. image:: /images/monitorcenter.gif
-    :alt: "Animated gif showing how to set up your monitor with PsychoPy"
+        :alt: Animation of setting up a monitor in PsychoPy. In Monitor Center, a new monitor called "myMonitor" is created, its screen width, size in pixels and viewing distance are filled in, and it is saved. The same name is then typed into the Monitor field on the Screen tab of Experiment Settings.

@@ -7,6 +7,6 @@ To work the demo needs a square image called face.jpg (e.g. :download:`/images/f
 
 .. image:: /images/demo_face.jpg
    :target: documentation.html
-   :alt: draw a drifting plaid
+   :alt: A PsychoPy window on a computer desktop, showing a tilted cut-out photo of a face next to a smaller copy tinted blue and yellow, on a black background
 
 .. literalinclude:: face.py

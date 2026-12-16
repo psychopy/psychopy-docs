@@ -55,6 +55,7 @@ While you can run PsychoPy from your system's root Python, it's best to create a
 #. Open the "Run and Debug" tab on the sidebar, its icon looks like this:
    
    .. image:: ./vscode_debug_icon.png
+       :alt: The Run and Debug icon: a triangular play button with a small bug at its lower left.
 
 #. Under "Environment Managers" click on the + button on the section labelled "venv" (short for "Virtual ENVironment")
 #. Select "Custom" and then "Python 3.10" to create a venv from the Python you installed earlier

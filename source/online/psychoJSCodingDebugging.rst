@@ -52,6 +52,7 @@ Errors in your experiment can manifest in multiple ways. The easiest way to cate
 Python Syntax Errors (seen in Auto-translate code components)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 .. figure:: /images/syntaxError.png
+    :alt: A code component with Code Type set to "Auto->JS". The Python on the left is "if a == b:" followed by "c = 1" without the indentation it needs. The JavaScript side shows only the comment "Syntax Error: Fix Python code".
     :scale: 90%
 
     A code component used in PsychoPy Builder. In this example, "Code Type" is set to "Auto > JS" meaning python code (on the left) will transpile to JavaScript (on the right). In this example there is a python coding error, which means the transpilation cannot occur.
@@ -63,6 +64,7 @@ One of the advantages of using auto translate code components is that the transp
 Synchronisation Errors (seen in the PsychoPy Runner Stdout)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 .. figure:: /images/runnerSyncError.png
+    :alt: PsychoPy Runner with a long error message in the Stdout panel. The final lines include "You are not allowed to push code to this project" and "The requested URL returned error: 403".
     :scale: 70%
 
     An example "synchronisation error" as shown in PsychoPy Runner. In this example the experimenter is attempting to synchronise an experiment while logged into a different Pavlovia account in PsychoPy Builder.
@@ -72,6 +74,7 @@ Errors that occur here during synchronisation are often related to the connectio
 Synchronisation Errors (seen in a pop-up when synchronising)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 .. figure:: /images/syncError.png
+    :alt: A PsychoPy3 Error pop-up saying that PsychoPy encountered an unhandled internal error. The last line under Details reads "CodeGenerationException: Variables for allowKeys aren't supported for JS yet".
     :scale: 90%
 
     An example "synchronisation error" as shown in PsychoPy Builder. In this example the experimenter has set the *Allowed keys* of a keyboard component as a variable, which is not yet supported in PsychoJS.
@@ -83,6 +86,7 @@ Errors occur here when PsychoPy is unable to create a JavaScript file from your 
 Launch Errors (stuck on "initialising the experiment")
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 .. figure:: /images/initialising.png
+    :alt: A blank white page showing only the text "initialising the experiment...".
     
     The "initialising the experiment" message shown when launching and experiment in pavlovia.org.
 
@@ -93,6 +97,7 @@ If, when you try to launch your experiment, it is stuck on "initialising the exp
 Resource Errors
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 .. figure:: /images/networkError.png
+    :alt: A browser error dialog reading: "Unfortunately we encountered the following error: when setting the image of ImageStim: kitten; when getting the value of resource: kitten.jpg; unknown resource".
     :scale: 70%
 
     An example "unknown resource" error message as shown in pavlovia.org. In this example the experiment cannot locate an image.
@@ -104,6 +109,7 @@ To understand resource errors it is really important to understand :ref:`handlin
 Semantic Errors
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 .. figure:: /images/referenceError.png
+    :alt: A browser error dialog reading: "Unfortunately we encountered the following error: ReferenceError: thisObjectIsNotDefined is not defined".
     :scale: 50%
 
     An example "semantic error" where something is not defined (Typically a variable name).

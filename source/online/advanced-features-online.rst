@@ -75,6 +75,7 @@ In the sections below, we will walk through each use case and how to implement i
 You can access the Shelf in your `Pavlovia.org <https://pavlovia.org/>`__ account by selecting Dashboard > Shelf.
 
 .. figure:: /images/shelf_access.png
+    :alt: Two overlapping Pavlovia screenshots. In the first, a red arrow points to the Shelf tab of the Dashboard. The second shows the Shelf page, with an "Add new record" button above a table of five records of the types integer, text, list, boolean and dictionary.
     :name: shelfAccess
     :align: center
     :figclass: align-center
@@ -96,6 +97,7 @@ Counterbalancing
 We now have a Counterbalance Routine where you can set up your counterbalance groups in Builder Mode and interact with the Shelf with the record type, Counterbalance.
 
 .. figure:: /images/counterbalanceBuilder.png
+    :alt: The Basic tab of a Counterbalance routine called "counterbalance_test". "Groups from..." is set to "Num. groups", with 3 groups, 10 slots per group and 1 repeat. "End experiment on depletion" is ticked.
     :name: counterbalanceBuilder
     :align: center
     :figclass: align-center
@@ -110,6 +112,7 @@ In your Shelf view of your Dashboard, click on Add Record. In Key, add the name 
 Once you click on Ok, you will see an empty table in Value. Here, set up the same group parameters as in your Builder task.
 
 .. figure:: /images/counterbalanceRecordTypeParameters.png
+    :alt: Editing the value of a Counterbalance shelf record. There are columns for groups A, B and C, each with 10 slots, and the number of repetitions is set to 1. Completed and reserved counts are all 0.
     :name: counterbalanceRecordTypeParameters
     :align: center
     :figclass: align-center
@@ -120,6 +123,7 @@ Once you click on Ok, you will see an empty table in Value. Here, set up the sam
 Your resulting Shelf record should look like this:
 
 .. figure:: /images/counterbalanceRecordType.png
+    :alt: A shelf record with the key "counterbalance_test" and type COUNTERBALANCE. Its value is a table for groups A, B and C, each with a target of 10. Completed counts are 1, 2 and 0, and reserved counts are 1, 0 and 1.
     :name: counterbalanceRecordType
     :align: center
     :figclass: align-center
@@ -439,6 +443,7 @@ Multiplayer activities first require a matchmaking routine to pair a participant
 The demo requires three entries on the shelf (which you will need to re-create on your own shelf if you want to create your own copy of the demo):
 
 .. figure:: /images/multiplayer_images/multiplayerShelf.png
+    :alt: Three shelf records for the multiplayer demo. player_pairs is a dictionary matching each player's ID to their partner's ID, unpaired_players is an empty list, and player_clicked is a dictionary matching player IDs to "red" or "green".
     :align: center
     :figclass: align-center
     :scale: 50
@@ -454,6 +459,7 @@ The experiment starts with a matchmaking routine. This routine displays a messag
 1. Check if the current player's Pavlovia ID is already present as a key in the :code:`player_pairs` dictionary. If so, record the value of that entry as the partner ID.
 
 .. figure:: /images/multiplayer_images/matchmakingStep1.png
+    :alt: JavaScript in the Each Frame tab of the "matchmaker" code component. It calls psychoJS.shelf.getDictionaryFieldValue to look up the participant's ID in player_pairs. If a partner is found, it stores the value as partner_id and sets found_match to true.
     :name: matchmakingStep1
     :align: center
     :figclass: align-center
@@ -462,6 +468,7 @@ The experiment starts with a matchmaking routine. This routine displays a messag
 2. If the current player's Pavlovia ID is not a key in the :code:`player_pairs` dictionary, check the :code:`unpaired_players` list. If there is already an unpaired player listed, record them as the partner ID, remove them from the :code:`unpaired_players` list, and add two matched entries to :code:`player_pairs`, one for the current player and one for the partner.
 
 .. figure:: /images/multiplayer_images/matchmakingStep2.png
+    :alt: JavaScript in the Each Frame tab of the "matchmaker" code component. If no match has been found, it calls psychoJS.shelf.getListValue to get unpaired_players, takes an ID from the list with pop, checks that it is not the participant's own ID, and stores it as partner_id.
     :name: matchmakingStep2
     :align: center
     :figclass: align-center
@@ -470,6 +477,7 @@ The experiment starts with a matchmaking routine. This routine displays a messag
 3. If the :code:`unpaired_players` list is empty, add the current player's ID to the :code:`unpaired_players` list, and repeat from step 1.
 
 .. figure:: /images/multiplayer_images/matchmakingStep3.png
+    :alt: JavaScript in the Each Frame tab of the "matchmaker" code component. If no match has been found, it adds the participant's ID to unpaired_players once, using psychoJS.shelf.setListValue, then resets the checking variables to false to try again.
     :name: matchmakingStep3
     :align: center
     :figclass: align-center
@@ -480,6 +488,7 @@ To prevent the code from freezing every time it checks the shelf, this code uses
 As a safety measure to ensure that the unpaired player list is cleared, the code component also includes an "end routine" step that makes sure the current player ID is removed from the list. Because it does not use :code:`await`, this can happen while the experiment proceeds to the next routine.
 
 .. figure:: /images/multiplayer_images/matchmakingEnd.png
+    :alt: JavaScript in the End Routine tab of the "matchmaker" code component. It gets the unpaired_players list from the shelf, loops through it looking for the participant's own ID in order to remove it, and saves the list back to the shelf.
     :name: matchmakingEnd
     :align: center
     :figclass: align-center
@@ -490,6 +499,7 @@ After a partner has been found, the participant moves on to the coordination gam
 1. When the current player clicks a card, add an entry to the :code:`player_clicked`: dictionary with the current player's ID as a key and the value equal to the color that the current player clicked.
 
 .. figure:: /images/multiplayer_images/coordinationUpdate.png
+    :alt: JavaScript in the Each Frame tab of the "coord_task" code component. Once the player has made a choice, it calls psychoJS.shelf.setDictionaryFieldValue to save that choice in player_clicked under the participant's ID.
     :name: coordinationUpdate
     :align: center
     :figclass: align-center
@@ -498,6 +508,7 @@ After a partner has been found, the participant moves on to the coordination gam
 2. Check whether the partner ID has appeared as a key in the :code:`player_clicked` dictionary, and if so, animate one of the partner's cards (always the left one) as moving toward the center (and record what color they actually chose in a separate variable).
 
 .. figure:: /images/multiplayer_images/coordinationCheck.png
+    :alt: JavaScript in the Each Frame tab of the "coord_task" code component. It calls psychoJS.shelf.getDictionaryFieldValue to look up partner_id in player_clicked. If there is a result it is stored as partnerchoice; otherwise the check is reset to run again.
     :name: coordinationCheck
     :align: center
     :figclass: align-center
@@ -521,6 +532,7 @@ Leaderboards are a fun way of adding an element of gamification to your tasks! Y
 You would not need to add any fields within the shelf record on Pavlovia as they will automatically be populated when the task is completed. As more people complete the task, the shelf record would look like so:
 
 .. figure:: /images/leaderboard_images/exampleLeaderboardShelf.png
+    :alt: A shelf record with the key "leaderboard_scores" and type DICTIONARY. Its value holds five participant IDs, each with an accuracy and an rt score.
     :name: leaderboardShelf
     :align: center
     :figclass: align-center
@@ -529,6 +541,7 @@ You would not need to add any fields within the shelf record on Pavlovia as they
 If you would like to just record each participants' scores, you would only need the following code component:
 
 .. figure:: /images/leaderboard_images/setupLeaderboardCode.png
+    :alt: JavaScript in the End Routine tab of the "setup_dict" code component. It calls psychoJS.shelf.setDictionaryFieldValue with the key "leaderboard_scores", the participant's ID as the field name, and their average accuracy and reaction time as the value.
     :name: leaderboardCodeComponent
     :align: center
     :figclass: align-center
@@ -537,12 +550,14 @@ If you would like to just record each participants' scores, you would only need 
 This is how you would fetch all the records that's stored within the leaderboard.
 
 .. figure:: /images/leaderboard_images/fetchLeaderboardCode1.png
+    :alt: JavaScript in the Before Experiment tab of the "fetch_scores" code component, which declares the variable: var leaderboard;
     :name: fetchLeaderboardCodeComponent1
     :align: center
     :figclass: align-center
     :width: 75%
 
 .. figure:: /images/leaderboard_images/fetchLeaderboardCode2.png
+    :alt: JavaScript in the Begin Routine tab of the "fetch_scores" code component. It sets leaderboard to the result of await psychoJS.shelf.getDictionaryFieldValue with the key "leaderboard_scores", then logs it to the console.
     :name: fetchLeaderboardCodeComponent2
     :align: center
     :figclass: align-center
@@ -553,6 +568,7 @@ This is how you would fetch all the records that's stored within the leaderboard
 This is an example JavaScript snippet to fetch all the reaction times recorded and calculate the average reaction times:
 
 .. figure:: /images/leaderboard_images/leaderboardRTCode.png
+    :alt: JavaScript in the Begin Routine tab of the "rt_code" code component. It loops through the participants in leaderboard, adds each "rt" value to a list called all_rts, then calculates the mean with util.average(all_rts).
     :name: leaderboardRTCodeComponent1
     :align: center
     :figclass: align-center
@@ -563,12 +579,14 @@ This is an example JavaScript snippet to fetch all the reaction times recorded a
 This is an example JavaScript snippet to fetch all the accuracy stored and sort them in descending order:
 
 .. figure:: /images/leaderboard_images/leaderboardAccuracyCode1.png
+    :alt: JavaScript in the Before Experiment tab of the "acc_code" code component. It creates an empty list called all_acc and defines a function, printAcc, which goes through a nested dictionary and adds each accuracy to the list.
     :name: leaderboardSortAccuracyCodeComponent1
     :align: center
     :figclass: align-center
     :width: 75%
 
 .. figure:: /images/leaderboard_images/leaderboardAccuracyCode2.png
+    :alt: JavaScript in the Begin Routine tab of the "acc_code" code component. It calls printAcc(leaderboard) to fetch all accuracies, then sorts them in descending order with all_acc.sort((a, b) => b - a).
     :name: leaderboardSortAccuracyCodeComponent2
     :align: center
     :figclass: align-center
@@ -577,12 +595,14 @@ This is an example JavaScript snippet to fetch all the accuracy stored and sort 
 The above code component only sorts the accuracies of each participant but doesn't return the participants' IDs. To get the sorted IDs, you would need the following code component:
 
 .. figure:: /images/leaderboard_images/leaderboardSortID1.png
+    :alt: JavaScript in the Before Experiment tab of the "sort_ppt_on_acc" code component. It declares the variables sorted_acc, set to an empty list, and scores.
     :name: leaderboardSortIDCodeComponent1
     :align: center
     :figclass: align-center
     :width: 75%
 
 .. figure:: /images/leaderboard_images/leaderboardSortID2.png
+    :alt: JavaScript in the Begin Routine tab of the "sort_ppt_on_acc" code component. It adds every participant ID in leaderboard to sorted_acc, then sorts the IDs by accuracy in descending order with sorted_acc.sort((a, b) => leaderboard[b].accuracy - leaderboard[a].accuracy).
     :name: leaderboardSortIDCodeComponent2
     :align: center
     :figclass: align-center
@@ -591,6 +611,7 @@ The above code component only sorts the accuracies of each participant but doesn
 The IDs and accuracy scores are stored in the separate lists (in descending order) and therefore can be indexed. In this example, we index the first 5 IDs and accuracy scores.
 
 .. figure:: /images/leaderboard_images/leaderboardExample.png
+    :alt: A colorful game-style leaderboard ranking five participant IDs by accuracy. The first four have a score of 100 and the fifth has 50. There is a Replay button at the bottom.
     :name: leaderboardExample
     :align: center
     :figclass: align-center
@@ -608,6 +629,7 @@ Checking existing participant IDs
 When running multi-session experiments online, it is sometimes difficult to tell if the person accessing the link is a participant from a previous session. This participant ID checker using the List type Shelf uses a prepopulated list of IDs to first check if the participant ID entered at the startup dialog box exists in the prepopulated list (see list below for accepted IDs) before either showing a message saying "Welcome back!" or "Sorry, your id couldn't be found."
 
 .. figure:: /images/shelf_list_ids.png
+    :alt: Spreadsheet column with the heading "participantID", listing nine accepted IDs: 12345abc, def67890, username@email.com, and participant1 to participant6.
     :name: acceptedIDs
     :align: center
     :figclass: align-center
@@ -615,6 +637,7 @@ When running multi-session experiments online, it is sometimes difficult to tell
 In the experiment files, there's a spreadsheet which automatically formats the IDs to be copied into the Shelf record (see below for an example).
 
 .. figure:: /images/shelf_id_record.png
+    :alt: A shelf record with the key "check_ids" and type LIST. Its value is a list of the nine accepted participant IDs, each in double quotes and separated by commas.
     :name: shelf_id_record
     :align: center
     :figclass: align-center

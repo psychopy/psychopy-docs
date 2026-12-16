@@ -29,6 +29,7 @@ Setting up our experiment
 In it's simplest form, our experiment consists of 3 components, a fixation cross to start the trial, a text component to present our letter and a keyboard component to gather responses. You can see that here we have set the `start` and `duration` parameters of each component such that the fixation is presented for 0.5 seconds, followed by a letter for 0.5 seconds. The participant can start responding as soon as the letter is presented, they can also respond for 0.5 seconds after it has been presented. 
 
 .. image:: ./n_back_basic_flow.png
+   :alt: A "trial" routine timeline in PsychoPy Builder. A text component called "fixation" runs from 0 to 0.5 seconds, a text component called "letter" from 0.5 to 1 second, and a keyboard component called "key_resp" from 0.5 to 1.5 seconds.
    :width: 100 %
 
 

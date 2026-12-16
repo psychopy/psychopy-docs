@@ -20,6 +20,7 @@ Serial port addresses are different depending on whether you're using a Mac or a
 * In the terminal window, you'll see a long list of port names like in the screenshot below:
 
 .. figure:: /images/terminalPorts.png
+    :alt: Terminal output listing port names in two columns, from /dev/ttyp0 to /dev/ttype on the left and /dev/ttyt1 to /dev/ttytf on the right.
     :scale: 50%
 
 * To find out which one your device is connected to, you can remove and replace your device to see which port name is changing.
@@ -30,6 +31,7 @@ Serial port addresses are different depending on whether you're using a Mac or a
 * Open the `Device Manager` and click on the `Ports` drop down to show available ports like in the screenshot below:
 
 .. figure:: /images/deviceManager.png
+    :alt: Windows Device Manager with a red box around the expanded "Ports (COM & LPT)" section, which lists COM1, LPT1, COM2, COM3 and COM10002.
 
 * If it's not obvious which port your device is connected to, remove and replace your device to see which port name changes.
 
@@ -42,6 +44,7 @@ If you're using PsychoPy version 2022.2 or later, you can use the serial port co
 * The serial port component can be found in both the I/O and EEG component drop down menus. Add in a serial port component to the routine that you'd like triggers to be sent from by selecting it from the menu:
 
 .. figure:: /images/serial1.png
+    :alt: The PsychoPy Builder component panel with the EEG section open and an arrow pointing to the Serial Out component.
     :scale: 50%
 
     Select the `SerialPort` component from the `I/O` or `EEG` component drop-down menus.
@@ -50,6 +53,7 @@ If you're using PsychoPy version 2022.2 or later, you can use the serial port co
 * For maximum precision, we'll set the trigger to be sent when the status of our stimulus is set to `started`:
 
 .. figure:: /images/serial2.png
+    :alt: The Basic tab of a Serial Port component, with an arrow pointing to the Start setting. Its drop-down is open, with "condition" highlighted below time (s) and frame N.
 
     In the `Basic` tab, we'll choose to start our trigger when a condition is met by selecting `condition` from the `Start` drop down.
 
@@ -60,12 +64,14 @@ If you're using PsychoPy version 2022.2 or later, you can use the serial port co
 * Next, we need to set the address of the serial port that we want to use. To do this, write the address of the port in the `Port` field:
 
 .. figure:: /images/serial3.png
+    :alt: The Basic tab of a Serial Port component, with an arrow pointing to the Port field, which is set to COM3. Start is now set to the condition $stimulus.status == STARTED.
 
     Type in the address of your serial port.
 
 * Next, we'll set the data that we'd like to send to the device at the start of the pulse, and what we want it to be reset to at the end of the pulse. Do this by completing the `Start data` and `Stop data` fields:
 
 .. figure:: /images/serial4.png
+    :alt: The Basic tab of a Serial Port component, with an arrow pointing to the "Start data" field, set to 1, and the "Stop data" field, set to 0.
 
     What do you want PsychoPy to send at the start of your trigger pulse, and what do you want it to be reset to at the end of the pulse?
 
@@ -85,6 +91,7 @@ Using a Code Component to communicate via Serial Port
 * First, add in a code component to your `Instructions` routine (or something similar, at the start of your experiment):
 
 .. figure:: /images/insertCode.png
+    :alt: PsychoPy Builder with an arrow leading from the Code component, in the Custom section of the component panel, to the code Properties dialog it opens. The Begin Experiment tab is selected, showing two empty code panels side by side.
 
     Select the `Code component` from the `Custom` component drop-down
 
@@ -127,6 +134,7 @@ Test your triggers
 * To check that everything works, we recommend that you set up a very basic experiment that looks similar to this:
 
 .. figure:: /images/serialExp.png
+    :alt: PsychoPy Builder showing a simple test experiment. The Flow has an instructions routine, a trials routine inside a loop, and an end routine. The instructions routine contains a text component, a keyboard component and a code component called "init_code".
 
 
 

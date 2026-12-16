@@ -23,6 +23,7 @@ You can:
 - Modify templates safely knowing they are already configured for online use
 
 .. figure:: /images/downloadTemplate.png
+    :alt: Two screenshots joined by red arrows. On a Pavlovia experiment tile, an arrow points to the "view code" button, then another leads to the Download button on the experiment's GitLab page.
     :name: downloadTemplate
     :align: center
     :figclass: align-center

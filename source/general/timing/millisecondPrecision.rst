@@ -47,10 +47,12 @@ The top of the screen appears 5-15 ms before the bottom
 For most monitor technologies, the lines of pixels are drawn sequentially from the top to the bottom and once the bottom line has been drawn the screen is finished and the line returns to the top (the Vertical Blank Interval, VBI). Most of your frame interval is spent drawing the lines, with 1-2ms being left for the VBI. This means that the pixels at the bottom are drawn '''up to 10 ms later''' than the pixels at the top of the screen. At what point are you going to say your stimulus 'appeared' to the participant?
 
 .. figure:: /images/TopOfScreen.jpg
+    :alt: Oscilloscope screen with two traces. The lower trace steps up when the stimulus is requested. The upper trace shows a small pulse on each screen refresh, which becomes a much taller pulse about 6 ms after the step and stays tall for five refreshes.
 
     Figure 1: photodiode trace at top of screen. The image above shows the luminance trace of a CRT recorded by a fast photo-sensitive diode at the top of the screen when a stimulus is requested (shown by the square wave). The square wave at the bottom is from a parallel port that indicates when the stimulus was flipped to the screen. Note that on a CRT the screen at any point is actually black for the majority of the time and just briefly bright. The visual system integrates over a large enough time window not to notice this. On the next frame after the stimulus 'presentation time' the luminance of the screen flash increased.
 
 .. figure:: /images/BottOfScreen.jpg
+    :alt: Oscilloscope screen with two traces. The lower trace steps up when the stimulus is requested. The upper trace shows one more small pulse after the step before the first of five tall pulses, which comes about 16 ms after the step.
 
     Figure 2: photodiode trace of the same large stimulus at bottom of screen. The image above shows comes from exactly the same script as the above but the photodiode is positioned at the bottom of the screen. In this case, after the stimulus is 'requested' the current frame (which is dark) finishes drawing and then, 10ms later than the above image, the screen goes bright at the bottom.
 
@@ -141,5 +143,6 @@ Most recently we added support for the Psychophysics Toolbox audio library (Psyc
 For further information please see the documentation about the :ref:`Sound library <soundAPI>`
 
 .. figure:: /images/audioScope_win10_PTB_mode3.png
+    :alt: Oscilloscope screen with 1 ms gridlines. A cyan trigger trace steps up at time zero, and overlaid yellow sine-wave traces from repeated sound onsets all begin within about 1 ms of it.
 
     With the new PTB library you can achieve not only sub-millisecond precision, but roughly sub-millisecond lags!! You do need to know how to configure this though and testing it can only be done with hardware.
