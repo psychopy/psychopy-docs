@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Build docs",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "sphinx",
+            "args": [ "-b", "dirhtml", "source", "build/html", "-D", "exclude_patterns=api/*" ]
+        }
+    ]
+}
